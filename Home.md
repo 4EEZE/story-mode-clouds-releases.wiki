@@ -1,16 +1,10 @@
-# Elsewhen wiki
+# Wiki on the shelf
 
-How to change what the mod shows and says with your own resource packs. Everything here is a plain resource pack:
-no code, no datapack, reloaded with **F3+T**.
+The memory/research/experiment prototype was shelved in Elsewhen 0.8.1. Its previous wiki is preserved
+in the [archive](https://github.com/4EEZE/story-mode-clouds-releases/tree/main/archive/wiki-0.8.0).
+Those pages describe the old prototype, not the current feature set.
 
-> The memory screen (notes, ideas, research, concepts) came in 0.8.0 "Cranberry" as a proof of concept. Its
-> file formats may still change.
-
-- [Resource packs](Resource-packs) -- where files go and which pack wins
-- Memory screen
-  - [Kinds of note](Memory-kinds) -- add a kind, recolour one, put it on a layer
-  - [Ideas](Ideas) -- hide things from ideas, name them
-  - [Research](Research) -- which creatures, biomes and blocks are noted, and what is said of them
-  - [Concepts](Concepts) -- ways of making things and their stations (the galaxies)
-- [Inner voice](Inner-voice) -- its lines, in any language
-- [Biome colours](Biome-colours) -- fog and sky by biome, and the clouds' shape
+Recipe discovery, resource-pack interface styling, atmosphere and the ordinary inner voice remain active.
+Current [README](https://github.com/4EEZE/story-mode-clouds-releases#readme),
+[pack instructions](https://github.com/4EEZE/story-mode-clouds-releases/blob/main/docs/resource-packs.md)
+and [changelog](https://github.com/4EEZE/story-mode-clouds-releases/blob/main/CHANGELOG.md) live in the release repository.

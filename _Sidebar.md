@@ -1,8 +1,3 @@
-- [Home](Home)
-- [Resource packs](Resource-packs)
-- [Kinds of note](Memory-kinds)
-- [Ideas](Ideas)
-- [Research](Research)
-- [Concepts](Concepts)
-- [Inner voice](Inner-voice)
-- [Biome colours](Biome-colours)
+[Wiki on the shelf](Home)
+
+[Current documentation](https://github.com/4EEZE/story-mode-clouds-releases#readme)
